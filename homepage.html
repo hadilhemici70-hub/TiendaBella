@@ -1,0 +1,414 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Index</title>
+    <link rel="stylesheet" href="testt.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #e0f7fa, #fce4ec);
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .main-content {
+            padding: 40px;
+            text-align: center;
+        }
+
+        h1.test4 {
+            font-size: 3rem;
+            color: #ec407a;
+        }
+
+        h5.test4 {
+            font-size: 1.5rem;
+            color: #26c6da;
+        }
+
+        table {
+            margin: 30px auto;
+            border-collapse: collapse;
+            background-color: #ffffffcc;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        td.test1, td.test2, td.test3 {
+            padding: 12px;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        td.test2 {
+            font-size: 1.4rem;
+            background-color: #f8bbd0;
+            color: #880e4f;
+        }
+
+        td.test1 {
+            background-color: #b2ebf2;
+            color: #004d40;
+        }
+
+        td.test3 img {
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        td.test3 img:hover {
+            transform: scale(1.05);
+        }
+
+        a {
+            text-decoration: none;
+            color: #ec407a;
+            font-weight: bold;
+        }
+
+        .footer {
+            display: flex;
+            justify-content: space-around;
+            padding: 30px;
+            background-color: #fce4ec;
+            margin-top: 60px;
+            flex-wrap: wrap;
+        }
+
+        .footer-section {
+            flex: 1;
+            min-width: 200px;
+            padding: 10px;
+        }
+
+        .footer-section h2 {
+            color: #ec407a;
+        }
+
+        .footer-section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-section ul li {
+            margin: 8px 0;
+        }
+
+        .footer-section ul li a {
+            color: #26c6da;
+        }
+
+        /* Geometric Shapes */
+        body::before, body::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.1;
+            z-index: 0;
+        }
+
+        body::before {
+            width: 500px;
+            height: 500px;
+            background: #ec407a;
+            top: -150px;
+            left: -150px;
+        }
+
+        body::after {
+            width: 300px;
+            height: 300px;
+            background: #26c6da;
+            bottom: -100px;
+            right: -100px;
+        }
+
+        .main-content, .footer {
+            position: relative;
+            z-index: 1;
+        }
+    /* ==== Floating Shopping Icons (SVG Version) ==== */
+    .floating-icon {
+        position: fixed;
+        opacity: 0.08;
+        z-index: 0;
+        pointer-events: none;
+        animation: float 15s linear infinite;
+        width: 30px;
+        height: 30px;
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(100vh) translateX(10vw) rotate(0deg); }
+        100% { transform: translateY(-100px) translateX(calc(10vw + 50px)) rotate(360deg); }
+    }
+        
+         .nav-bar {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 15px 0;
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .nav-links a {
+            color: #333;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #be40ec;
+        }
+        .nav-bar {
+        display: flex;
+        align-items: center;
+        background: white;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        padding: 15px 40px;
+    }
+    
+    .nav-bar h1 {
+        font-size: 24px;
+        color: #333;
+        margin: 0;
+        margin-right: 40px;
+    }
+    
+    .nav-links {
+        display: flex;
+        justify-content: center;
+        flex-grow: 1;
+        gap: 40px;
+    }
+    
+    .nav-links a {
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 16px;
+        transition: color 0.3s;
+    }
+        .tagline {
+        text-align: center;
+        margin: 40px 0;
+        perspective: 500px;
+    }
+    
+    @keyframes gradient {
+        0% { background-position: 0% 50% }
+        50% { background-position: 100% 50% }
+        100% { background-position: 0% 50% }
+    }
+      .tagline {
+        text-align: center;
+        margin: 40px 0;
+        font-family: 'Montserrat', sans-serif;
+    }
+    
+    .tagline-text {
+        color:aqua;
+    }
+    .tagline {
+        text-align: center;
+        margin: 40px 0;
+        font-family: 'Montserrat', sans-serif;
+    }
+    
+    .tagline-text {
+        font-size: 2.5rem;
+        font-weight: 800;
+        background: linear-gradient(45deg, #ec407a, #26c6da);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+         
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .tagline-text::before,
+    .tagline-text::after {
+        content: "";
+        display: block;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: currentColor;
+        opacity: 0.7;
+    } 
+     
+    </style>
+</head>
+<body>
+     <nav class="nav-bar">
+    <h1  class="tiendabella"style="font-family:geometric" style="color: #26c6da">TiendaBella</h1>
+    <div class="nav-links">
+        <a href="homepage.html" style="color: #d840ec">HOME</a>
+        <a href="#" style="color: #d840ec">SERVICES</a>
+        <a href="#" style="color: #d840ec">sections</a>
+        <a href="#" style="color: #d840ec">Payment methods</a>
+    </div>
+</nav>
+         
+    <div class="main-content">
+        <div class="tagline">
+    <div class="tagline-text">You imagined  It  We Created It</div>
+</div>
+ 
+        <table border="1" width="300">
+            <tr><td colspan="5" class="test2">Shoes</td></tr>
+            <tr>
+                <td class="test3"><a href="commande_produit1.html?name=Christian louboutin&price=13000&image=images/shoes1.jpg"><img src="images/shoes1.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=jimmy CHOO&price=29000&image=images/shoes2.jpg"><img src="images/shoes2.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=zaraheels&price=82000&image=images/zara.jpg"><img src="images/zara.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=MUI MUI &price=25000&image=images/shoes3.jpg"><img src="images/shoes3.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=SaintLaurent&price=65000&image=images/saintlaurent.jpg"><img src="images/saintlaurent.jpg" width="180"></a></td>
+            </tr>
+            <tr><td>13,000 DZD</td><td>29,000 DZD</td><td>82,000 DZD</td><td>25,000 DZD</td><td>65,000 DZD</td></tr>
+
+            <!-- Watches -->
+            <tr><td colspan="5" class="test2">Watches</td></tr>
+            <tr>
+                <td class="test3"><a href="commande_produit1.html?name=AppleWatch&price=12000&image=images/watch1.jpg"><img src="images/watch1.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=Silvi&price=38000&image=images/whatch2.jpg"><img src="images/whatch2.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=Bulova&price=134000&image=images/whatch3.jpg"><img src="images/whatch3.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=Rolex&price=160000&image=images/Rolex Lady-Datejust 28 NEW 2023 Two Tone Yellow Gold Silver_.. for $14,995 for sale from a Trusted Seller on Chrono24"><img src="images/Rolex Lady-Datejust 28 NEW 2023 Two Tone Yellow Gold Silver_.. for $14,995 for sale from a Trusted Seller on Chrono24" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=bulgari&price=75000&image=images/whatch5.jpg"><img src="images/whatch5.jpg" width="180"></a></td>
+            </tr>
+            <tr><td>12,000 DZD</td><td>38,000 DZD</td><td>134,000 DZD</td><td>160,000 DZD</td><td>75,000 DZD</td></tr>
+
+            <!-- Phones -->
+            <tr><td colspan="5" class="test2">Phones</td></tr>
+            <tr>
+                <td class="test3"><a href="commande_produit1.html?name=iphone 16 promax&price=2600000&image=images/phone1jpg.jpg"><img src="images/phone1jpg.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name= iphone 13promax&price=1808000&image=images/phone2.jpg"><img src="images/phone2.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=google pixel 9a&price=2004000&image=images/phone3.jpg"><img src="images/phone3.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name= samsung GT2pro&price=650390&image=images/phone4.jpg"><img src="images/phone4.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name= Samsung Galaxy Z Flip&price=1205000&image=images/phone5.jpg"><img src="images/phone5.jpg" width="180"></a></td>
+            </tr>
+            <tr><td>2,600,000 DZD</td><td>1,808,000 DZD</td><td>2,004,000 DZD</td><td>650,390 DZD</td><td>1,205,000 DZD</td></tr>
+
+            <!-- PCs -->
+            <tr><td colspan="5" class="test2">PCs</td></tr>
+            <tr>
+                <td class="test3"><a href="commande_produit1.html?name=DELL OPTIPLEX 3000 &price=26120&image=images/pc1.jpg"><img src="images/pc1.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=HP OMEN 54L&price=8800&image=images/pc2.jpg"><img src="images/pc2.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=MACBOCK air(25)&price=15400&image=images/pc3.jpg"><img src="images/pc3.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=Toshiba DX735-D3330&price=24540&image=images/pc4.jpg"><img src="images/pc4.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=LenovoThinkCentreM70qGen3Tiny&price=7600&image=images/pc5.jpg"><img src="images/pc5.jpg" width="180"></a></td>
+            </tr>
+            <tr><td>26,120 DZD</td><td>8,800 DZD</td><td>15,400 DZD</td><td>24,540 DZD</td><td>7,600 DZD</td></tr>
+
+            <!-- Clothes -->
+            <tr><td colspan="5" class="test2">Clothes</td></tr>
+            <tr>
+                <td class="test3"><a href="commande_produit1.html?name=BerryPorshe&price=2000&image=images/Berry Porsche 911.jpg"><img src="images/Berry Porsche 911.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=W-TEESHERT&price=3800&image=images/clothes2.jpg"><img src="images/clothes2.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=BOYFRIEND-j&price=3400&image=images/clothes3.jpg"><img src="images/clothes3.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=pas-d'elephant&price=1000&image=images/clothes4.jpg"><img src="images/clothes4.jpg" width="180"></a></td>
+                <td class="test3"><a href="commande_produit1.html?name=B-coat&price=4500&image=images/clothes5jpg.jpg"><img src="images/clothes5jpg.jpg" width="180"></a></td>
+            </tr>
+            <tr><td>2,000 DZD</td><td>3,800 DZD</td><td>3,400 DZD</td><td>1,000 DZD</td><td>4,500 DZD</td></tr>
+        </table>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-section">
+            <h2>Need Help?</h2>
+            <ul>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">Reclamation</a></li>
+                <li><a href="#">Returns</a></li>
+                <li><a href="#">Shipping Info</a></li>
+                <li><a href="#">FAQs</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h2>About</h2>
+            <ul>
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h2>Follow Us</h2>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">WhatsApp</a></li>
+            </ul>
+        </div>
+    </footer>
+<script>
+        // Search function
+        function searchProducts() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            const products = document.querySelectorAll('td.test3 a');
+            let found = false;
+
+            products.forEach(product => {
+                const productName = product.getAttribute('name').toLowerCase();
+                const productElement = product.parentElement.parentElement;
+                
+                if (productName.includes(searchTerm)) {
+                    productElement.style.display = '';
+                    found = true;
+                    
+                    // Smooth scroll to product
+                    if (!productElement.scrolledIntoView) {
+                        productElement.scrollIntoView({ behavior: 'smooth' });
+                        productElement.scrolledIntoView = true;
+                        
+                        // Highlight effect
+                        productElement.style.animation = 'highlight 2s';
+                        setTimeout(() => {
+                            productElement.style.animation = '';
+                        }, 2000);
+                    }
+                } else {
+                    productElement.style.display = 'none';
+                }
+            });
+
+            if (!found) {
+                alert('No products found matching "' + searchTerm + '"');
+            }
+        }
+
+        // Allow Enter key to trigger search
+        document.getElementById('searchInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                searchProducts();
+            }
+        });
+
+        // Add highlight animation
+        const style = document.createElement('style');
+        style.innerHTML = `
+            @keyframes highlight {
+                0% { background-color: rgba(236, 64, 122, 0.3); }
+                100% { background-color: transparent; }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+    <script src="test1.js"></script>
+</body>
+</html>

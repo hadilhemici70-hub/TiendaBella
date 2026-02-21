@@ -1,0 +1,65 @@
+<html>
+    <head>
+        <title> inscription HTML</title>
+        <link rel="stylesheet" href="test.css">
+
+    </head>
+    <body>
+        <h2 class="test4">TiandaBella Website</h2>
+        <form onsubmit="return  Validation_infos()"action="secure.php" method="POST"> 
+            <table border="1" width="100" class="test6">
+                <tr>  
+                    <td class="test5">Enter your first name</td> 
+                    <td class="test5"><input id="firstname" type="text" name="firstname" placeholder="Enter your first name"></td>
+                </tr>
+                <tr>
+                    <td class="test5">Enter your last name</td> 
+                    <td class="test5"><input id="lastname" type="text" name="lastname" placeholder="Enter your last name"></td>
+                </tr>
+                <tr>
+                    <td class="test5">Enter your age</td>  
+                    <td class="test5"><input id="age" type="number" name="age" placeholder="Enter your age"></td> 
+                </tr>
+                <tr>
+                    <td class="test5" name="wilaya">Enter your wilaya</td>
+                    <td class="test5">  
+                        <select id="wilaya" name="wilaya">
+                            <option value="algiers">Algiers</option>
+                            <option value="setif">Setif</option>
+                            <option value="annaba">Annaba</option>
+                            <option value="tlemcen">Tlemcen</option>
+                            <option value="oran">Oran</option>
+                        </select> 
+                    </td>
+                </tr> 
+                <tr>
+                    <td class="test5">Enter your phone number</td>
+                    <td class="test5"><input id="phone" type="text" name="phone" placeholder="Enter your phone number"></td>
+                </tr>
+                <tr>
+                    <td class="test5">Enter your email</td>
+                    <td class="test5"><input id="email" type="email" name="email" placeholder="Enter your email"></td> 
+                </tr>
+                <tr> 
+                    <td class="test5">Enter your full address</td>
+                    <td class="test5"><input id="address" type="text" name="address" placeholder="Enter your address"></td>
+                </tr>
+                <tr>
+                    <td class="test5"><input type="radio" name="gender" value="woman" checked> Woman</td>
+                    <td class="test5"><input type="radio" name="gender" value="man"> Man</td>
+                </tr>
+                <tr>
+                    <td class="test5"><input id="password" type="password" name="password" placeholder="Enter your password"></td>  
+                    <td class="test5"><input id="confirmPassword" name="confirmPassword"type="password" placeholder="Confirm your password"></td>
+                </tr>
+                <tr>
+                    <td class="test5"><input type="submit" value="Send"></td>
+                    <td class="test5"><input type="reset" value="Delete"></td>
+                </tr>
+            </table>
+        </form>
+         
+
+        <script src="test1.js"></script>
+    </body>
+</html>

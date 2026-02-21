@@ -1,0 +1,72 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Commande Produit</title>
+    <link rel="stylesheet" href="test.css">
+ 
+</head>
+<body>
+    <h1 class="test4">Place Your Order</h1>
+    <h2 id="product-name"></h2>
+    <img id="product-image" src="" width="300">
+    <p id="product-price"></p>
+
+    <form onsubmit="return  validation_order()" action="commande.php" method="POST">
+         <div class="modern-container">
+<table class="test6">
+            <tr>
+                <td rowspan="9" class="test5">
+                    <input type="hidden" name="product_image" id="product_image">
+                </td>
+            </tr>
+            <tr>
+                <td class="test5">Seller:</td>
+                <td class="test5"><a href="index.html"> TiendaBella Website</a></td>
+            </tr>
+            <tr>
+                <td class="test5">Product Name:</td>
+                <td class="test5"><input name="vondeur_prod" id="vondeur_prod" placeholder="Enter product name"></td>
+            </tr>
+            <tr>
+                <td class="test5">Price:</td>
+                <td class="test5"><input name="prix_prod" id="prix_prod" placeholder="Enter the price"></td>
+            </tr>
+            <tr>
+                <td class="test5">Product Reference:</td>
+                <td class="test5"><input name="Ref_prod" id="Ref_prod" placeholder="Enter the reference"></td>
+            </tr>
+            <tr>
+                <td class="test5">Color:</td>
+                <td class="test5">
+                    <input type="checkbox" name="color_prd" value="black"> Black <br>
+                    <input type="checkbox" name="color_prd" value="blue"> Blue <br>
+                    <input type="checkbox" name="color_prd" value="silver"> Silver <br>
+                    <input type="checkbox" name="color_prd" value="gold"> Gold <br>
+                </td>
+            </tr>
+            <tr>
+                <td class="test5">Quantity:</td>
+                <td class="test5">
+                    <input id="qty" type="number" name="quant_prod" id="qty" value="1" min="1">
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" class="test5">
+                    <p id="confirmationMessage"></p>
+                </td>
+            </tr>
+            <tr>
+                <td class="test5">
+                    <button type="submit">Send</button>
+                </td>
+                <td class="test5">
+                    <button type="reset" onclick="return delete_fields()">Delete</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+    <script src="test1.js"></script>
+</body>
+</div>
+</html>

@@ -1,0 +1,206 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login HTML</title>
+    <link rel="stylesheet" href="test.css">
+    <style>
+             body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to right, #fbc2eb, #a6c1ee);  
+            background-size: cover;
+            background-attachment: fixed;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            position: relative;
+        }
+
+       
+        .geometric-shapes {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .geometric-shapes .circle {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.3;
+            background: rgba(255, 255, 255, 0.5);
+            animation: moveShapes 10s infinite linear;
+        }
+
+        .geometric-shapes .square {
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background-color: rgba(255, 255, 255, 0.5);
+            opacity: 0.3;
+            animation: moveShapes 15s infinite linear;
+        }
+
+        /* Animation for geometric shapes */
+        @keyframes moveShapes {
+            0% {
+                transform: translate(0, 0);
+            }
+            50% {
+                transform: translate(100px, 100px);
+            }
+            100% {
+                transform: translate(0, 0);
+            }
+        }
+
+        /* Container for the form */
+        .login-container {
+            background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent white background */
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 350px;
+            text-align: center;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        /* Animation for fade-in effect */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Logo styling */
+        .login-container img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .login-container img:hover {
+            transform: scale(1.1);
+        }
+
+        /* Form input styling */
+        input[type="email"], input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        input[type="email"]:focus, input[type="password"]:focus {
+            border-color: #a459d1;
+            box-shadow: 0 0 8px rgba(164, 89, 209, 0.3);
+        }
+
+        /* Submit button styling */
+        input[type="submit"], input[type="reset"] {
+            width: 100%;
+            padding: 12px;
+            background-color: #a459d1;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        input[type="submit"]:hover, input[type="reset"]:hover {
+            background-color: #7f36a6;
+            transform: scale(1.05);
+        }
+
+        /* Link styling */
+        .link-row a {
+            color: #a459d1;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .link-row a:hover {
+            text-decoration: underline;
+        }
+
+        /* Create Account Section */
+        .create-account {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <div class="geometric-shapes">
+        </div>
+    <div class="login-container">
+        <h1 class="test4"><i>LOGIN</i></h1>
+
+        <form id="loginForm" action="tp1.php" method="POST">
+            <table class="test6">
+                <tr>
+                    <td colspan="2" align="center" class="test5">
+                        <img src="images/download.jpg" alt="Login Icon">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="test5">Email</td>
+                    <td class="test5">
+                        <input type="email" name="email" id="email" placeholder="Enter your email">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="test5">Password</td>
+                    <td class="test5">
+                        <input type="password" name="password" id="password" placeholder="Enter your password">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <p id="errorMessage"></p>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="test5">
+                        <button type="submit">Send</button>
+                    </td>
+                    <td class="test5">
+                        <input type="reset" value="Delete">
+                    </td>
+                </tr>
+                <tr class="link-row">
+                    <td class="test5" colspan="2">
+                        <div class="create-account">
+                            Create account? <a href="inscription.html">Click here</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </form>
+        <div id="loginMessage" style="margin-top: 10px; color: green; font-weight: bold;"></div>
+    </div>
+
+    <script src="test1.js"></script>
+</body>
+</html>

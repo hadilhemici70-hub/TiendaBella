@@ -1,0 +1,232 @@
+/* Reset and base styles */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fff0f5;
+    color: #333;
+}
+
+/* Header */
+.test4 {
+    text-align: center;
+    font-size: 2.5em;
+    color: #d63384;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Table Styles */
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border: none;
+}
+
+td {
+    padding: 15px;
+    text-align: center;
+    border: none;
+    vertical-align: middle;
+    font-weight: 500;
+}
+
+/* Header cells like 'shoes', 'pcs' etc. */
+.test2 {
+    background: #ffd6e6;
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #d63384;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 20px 0;
+}
+
+/* Section titles and links */
+.test1 {
+    background: #fff;
+    color: #333;
+    font-size: 1em;
+    padding: 10px;
+    font-weight: 600;
+}
+
+.test1 a {
+    color: #d63384;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.test1 a:hover {
+    text-decoration: underline;
+}
+
+/* Images */
+.test3 img {
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.test3 img:hover {
+    transform: scale(1.05);
+}
+
+/* Price cells */
+tr:last-child td {
+    font-size: 0.95em;
+    color: #333;
+    font-weight: bold;
+    background: #fffafc;
+}
+/* Make footer stick to bottom */
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1;
+}
+
+/* Footer Styling (your existing style or example below) */
+.footer {
+    background-color: #ffe6f0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    border-top: 3px solid #d63384;
+}
+
+.footer-section {
+    margin: 15px;
+    min-width: 200px;
+}
+.footer-section h2 {
+    color: #d63384;
+    font-size: 1.3em;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+.footer-section ul li a {
+    color: #555;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-section ul li a:hover {
+    color: #d63384;
+    text-decoration: underline;
+}
+/* Basic table styling to remove borders */
+table {
+    border-collapse: collapse;
+    width: 100%; /* Make the table take full width of its container */
+    margin: 20px auto; /* Adjust margin as needed */
+    background-color: transparent; /* Make the table background transparent */
+    box-shadow: none; /* Remove the table's box shadow if any */
+}
+
+td {
+    padding: 8px; /* Adjust padding as needed for spacing */
+    text-align: center; /* Center the content within each cell */
+    border: none; /* Remove cell borders */
+}
+
+/* Style for the product image cells */
+ /* Style for the product image cells with a gradient background */
+ td.test3 {
+     background-image: linear-gradient(to bottom right, #fce4ec, #e0f2f7, #f3e5f5); /* Light Pink, Light Blue, Light Purple */
+     border-radius: 8px; /* Add rounded corners to the container */
+     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); /* Add a subtle shadow */
+     padding: 15px; /* Increase padding within the product container */
+     margin: 5px; /* Add some margin between product items */
+ }
+
+ /* Style for the product images (keep these as before) */
+ td.test3 img {
+     width: 100%; /* Make the image fill its container */
+     max-width: 180px; /* Keep the original max width if desired */
+     height: auto; /* Maintain image aspect ratio */
+     border-radius: 6px; /* Add rounded corners to the images */
+     display: block; /* Remove extra space below inline images */
+     margin: 0 auto 10px auto; /* Center the image and add space below */
+     transition: transform 0.3s ease-in-out; /* Smooth hover effect */
+     background-color: white; /* Add a solid white background to the image itself to sit on the gradient */
+ }
+
+ td.test3 img:hover {
+     transform: scale(1.02); /* Slight zoom on hover */
+ }
+
+/* Style for product name and price (assuming they are in the next row) */
+table tr:nth-child(odd) td { /* Target odd rows which likely contain product info */
+    background-color: transparent; /* Ensure no background color */
+    color: #333; /* Set a default text color */
+    font-size: 0.9em; /* Adjust font size */
+    font-weight: normal; /* Remove bold if not desired */
+}
+
+/* Style specifically for the price row */
+table tr:nth-child(even) td { /* Target even rows which likely contain product titles */
+    background-color: transparent;
+    font-weight: bold;
+    color: #555;
+    padding-top: 5px; /* Add some space above the text */
+}
+
+/* Style for the category headers (e.g., Shoes, Watches) */
+td.test2 {
+    font-size: 1.2rem;
+    background-color: transparent; /* Remove background color */
+    color: #000; /* Set text color */
+    font-weight: bold;
+    padding: 15px 0; /* Add more vertical padding */
+    text-align: left; /* Align category headers to the left */
+}
+
+/* Ensure the colspan doesn't interfere with the visual grid */
+table tr td:first-child {
+    padding-left: 0;
+}
+
+table tr td:last-child {
+    padding-right: 0;
+}
+/* Style for the "Quick shopping?" and "Inscription?" cells */
+table tr:nth-child(1) td.test1,
+table tr:nth-child(2) td.test1 {
+    background-image: linear-gradient(to right, #fce4ec, #e0f2f7, #f3e5f5); /* Light Pink, Light Blue, Light Purple */
+    color: white !important; /* Ensure text color is white for better contrast */
+    font-weight: bold; /* Make the text bold */
+    text-align: center; /* Center the text */
+    padding: 10px; /* Add some padding */
+    border-radius: 5px; /* Add slight rounded corners */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+}
+
+/* Style specifically for the link within these cells */
+table tr:nth-child(1) td.test1 a,
+table tr:nth-child(2) td.test1 a {
+    color: white !important; /* Ensure link color is also white */
+    text-decoration: none; /* Remove underlines from links */
+}
+
+table tr:nth-child(1) td.test1 i,
+table tr:nth-child(2) td.test1 i {
+    font-style: normal; /* Remove italics from the "Quick shopping?" and "Inscription?" text */
+}
